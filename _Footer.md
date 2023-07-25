@@ -1,1 +1,2 @@
-my new toy
+my new toy : do a show
+
